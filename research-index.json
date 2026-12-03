@@ -2,8 +2,8 @@
     "profile":  {
                     "name":  "Dr. Muhammad Waqas",
                     "description":  "World\u0027s Top 2% Scientist (Stanford University \u0026 Elsevier 2026, Global Sub-Field Rank #950 in Environmental Engineering) \u0026 Top1000 Scholar (World Rank #109 in AI Hydrological Forecasting). Senior Researcher at Gyeongsang National University.",
-                    "site":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/",
-                    "primaryPublicationPage":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/publications.html",
+                    "site":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/",
+                    "primaryPublicationPage":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/publications.html",
                     "honors":  [
                                    "World\u0027s Top 2% Scientists (Stanford University \u0026 Elsevier, 2026 Edition - Sub-Field Rank #950 in Environmental Engineering)",
                                    "Top1000 Scholar (2026 Edition - Certified World Rank #109, Thailand Rank #2 in AI Hydrological Forecasting)"
@@ -48,7 +48,7 @@
                                                     "environmental data science"
                                                 ]
                 },
-    "generated":  "2026-11-24",
+    "generated":  "2026-12-03",
     "publications":  [
                          {
                              "title":  "On-Farm Composting of Agricultural Waste Materials for Sustainable Agriculture in Pakistan",
@@ -85,7 +85,7 @@
                              "landingPage":  "publications.html#on-farm-composting-of-agricultural-waste-materials-for-sustainable-agriculture-in-pakistan",
                              "file":  "papers/2022-01.pdf",
                              "fileUrl":  "papers/2022-01.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2022-01.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2022-01.pdf",
                              "preview":  "preview-2022-01.jpg",
                              "previewUrl":  "preview-2022-01.jpg",
                              "citationHint":  "On-Farm Composting of Agricultural Waste Materials for Sustainable Agriculture in Pakistan. Muhammad Waqas, 2022."
@@ -133,7 +133,7 @@
                              "landingPage":  "publications.html#runoff-estimation-using-advanced-soft-computing-techniques-a-case-study-of-mangla-watershe",
                              "file":  "papers/2022-02.pdf",
                              "fileUrl":  "papers/2022-02.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2022-02.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2022-02.pdf",
                              "preview":  "preview-2022-02.jpg",
                              "previewUrl":  "preview-2022-02.jpg",
                              "citationHint":  "Runoff Estimation Using Advanced Soft Computing Techniques A Case Study of Mangla Watershed Pakistan. Muhammad Waqas, 2022."
@@ -173,7 +173,7 @@
                              "landingPage":  "publications.html#composting-processes-for-agricultural-waste-management-a-comprehensive-review",
                              "file":  "papers/2023-03.pdf",
                              "fileUrl":  "papers/2023-03.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2023-03.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2023-03.pdf",
                              "preview":  "preview-2023-03.jpg",
                              "previewUrl":  "preview-2023-03.jpg",
                              "citationHint":  "Composting Processes for Agricultural Waste Management A Comprehensive Review. Muhammad Waqas, 2023."
@@ -230,7 +230,7 @@
                              "landingPage":  "publications.html#conference-paper-2-land-use-and-land-cover-prediction-with-qgis-based-machine-learning-alg",
                              "file":  "papers/2023-04.pdf",
                              "fileUrl":  "papers/2023-04.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2023-04.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2023-04.pdf",
                              "preview":  "preview-2023-04.jpg",
                              "previewUrl":  "preview-2023-04.jpg",
                              "citationHint":  "Conference paper 2 Land Use and Land Cover Prediction with QGIS-based Machine Learning Algorithms A Case Study of Tha Chin River Basin, Thailand. Muhammad Waqas, 2023."
@@ -250,7 +250,7 @@
                              "landingPage":  "publications.html#conference-paper-3-temperature-prediction-by-gene-expression-programming",
                              "file":  "papers/2023-05.pdf",
                              "fileUrl":  "papers/2023-05.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2023-05.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2023-05.pdf",
                              "preview":  "preview-2023-05.jpg",
                              "previewUrl":  "preview-2023-05.jpg",
                              "citationHint":  "Conference paper 3 Temperature prediction by gene expression programming. Muhammad Waqas, 2023."
@@ -288,7 +288,7 @@
                              "landingPage":  "publications.html#conference-paper-4-assessment-of-advanced-artificial-intelligence-techniques-for-flood-for",
                              "file":  "papers/2023-06.pdf",
                              "fileUrl":  "papers/2023-06.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2023-06.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2023-06.pdf",
                              "preview":  "preview-2023-06.jpg",
                              "previewUrl":  "preview-2023-06.jpg",
                              "citationHint":  "Conference paper 4 Assessment of Advanced Artificial Intelligence Techniques for Flood Forecasting. Muhammad Waqas, 2023."
@@ -335,7 +335,7 @@
                              "landingPage":  "publications.html#conference-paper-5-monitoring-land-use-land-cover-change-in-tha-chin-river-basin",
                              "file":  "papers/2023-07.pdf",
                              "fileUrl":  "papers/2023-07.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2023-07.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2023-07.pdf",
                              "preview":  "preview-2023-07.jpg",
                              "previewUrl":  "preview-2023-07.jpg",
                              "citationHint":  "Conference paper 5 Monitoring Land Use/Land Cover Change in Tha Chin River Basin. Muhammad Waqas, 2023."
@@ -373,7 +373,7 @@
                              "landingPage":  "publications.html#imputation-of-missing-daily-rainfall-data-a-comparison-between-artificial-intelligence-and",
                              "file":  "papers/2023-08.pdf",
                              "fileUrl":  "papers/2023-08.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2023-08.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2023-08.pdf",
                              "preview":  "preview-2023-08.jpg",
                              "previewUrl":  "preview-2023-08.jpg",
                              "citationHint":  "Imputation of missing daily rainfall data; A comparison between artificial intelligence and statistical techniques. Muhammad Waqas, 2023."
@@ -411,7 +411,7 @@
                              "landingPage":  "publications.html#potential-of-artificial-intelligence-based-techniques-for-rainfall-forecasting-in-thailand",
                              "file":  "papers/2023-09.pdf",
                              "fileUrl":  "papers/2023-09.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2023-09.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2023-09.pdf",
                              "preview":  "preview-2023-09.jpg",
                              "previewUrl":  "preview-2023-09.jpg",
                              "citationHint":  "Potential of Artificial Intelligence-Based Techniques for Rainfall Forecasting in Thailand A Comprehensive Review. Muhammad Waqas, 2023."
@@ -460,7 +460,7 @@
                              "landingPage":  "publications.html#a-critical-review-of-rnn-and-lstm-variants-in-hydrological-time-series-predictions",
                              "file":  "papers/2024-10.pdf",
                              "fileUrl":  "papers/2024-10.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-10.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-10.pdf",
                              "preview":  "preview-2024-10.jpg",
                              "previewUrl":  "preview-2024-10.jpg",
                              "citationHint":  "A critical review of RNN and LSTM variants in hydrological time series predictions. Muhammad Waqas, 2024."
@@ -499,7 +499,7 @@
                              "landingPage":  "publications.html#assessment-of-cmip6-gcms-for-selecting-a-suitable-climate-model-for-precipitation-projecti",
                              "file":  "papers/2024-11.pdf",
                              "fileUrl":  "papers/2024-11.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-11.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-11.pdf",
                              "preview":  "preview-2024-11.jpg",
                              "previewUrl":  "preview-2024-11.jpg",
                              "citationHint":  "Assessment of CMIP6 GCMs for selecting a suitable climate model for precipitation projections in Southern Thailand. Muhammad Waqas, 2024."
@@ -534,7 +534,7 @@
                              "landingPage":  "publications.html#book-chapter-2-assessment-of-rainfall-data-imputation-techniques-a-comparative-study-with",
                              "file":  "papers/2024-12.pdf",
                              "fileUrl":  "papers/2024-12.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-12.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-12.pdf",
                              "preview":  "preview-2024-12.jpg",
                              "previewUrl":  "preview-2024-12.jpg",
                              "citationHint":  "Book Chapter 2 Assessment of Rainfall Data Imputation Techniques A Comparative Study with Focus on Thai Rainfall Dataset. Muhammad Waqas, 2024."
@@ -594,7 +594,7 @@
                              "landingPage":  "publications.html#determination-of-crop-water-requirements-and-potential-evapotranspiration-for-sustainable",
                              "file":  "papers/2024-13.pdf",
                              "fileUrl":  "papers/2024-13.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-13.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-13.pdf",
                              "preview":  "preview-2024-13.jpg",
                              "previewUrl":  "preview-2024-13.jpg",
                              "citationHint":  "Determination of crop water requirements and potential evapotranspiration for sustainable coffee farming in response to future climate change scenarios. Muhammad Waqas, 2024."
@@ -614,7 +614,7 @@
                              "landingPage":  "publications.html#efficient-and-consistent-adaptive-mesh-generation-for-geophysical-models-a-case-study-over",
                              "file":  "papers/2024-14.pdf",
                              "fileUrl":  "papers/2024-14.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-14.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-14.pdf",
                              "preview":  "preview-2024-14.jpg",
                              "previewUrl":  "preview-2024-14.jpg",
                              "citationHint":  "Efficient and consistent adaptive mesh generation for geophysical models A case study over the Gulf of Thailand. Muhammad Waqas, 2024."
@@ -650,7 +650,7 @@
                              "landingPage":  "publications.html#incorporating-novel-input-variable-selection-method-for-in-the-different-water-basins-of-t",
                              "file":  "papers/2024-15.pdf",
                              "fileUrl":  "papers/2024-15.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-15.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-15.pdf",
                              "preview":  "preview-2024-15.jpg",
                              "previewUrl":  "preview-2024-15.jpg",
                              "citationHint":  "Incorporating novel input variable selection method for in the different water basins of Thailand. Muhammad Waqas, 2024."
@@ -689,7 +689,7 @@
                              "landingPage":  "publications.html#influence-of-el-nino-southern-oscillation-on-precipitation-variability-in-northeast-thaila",
                              "file":  "papers/2024-16.pdf",
                              "fileUrl":  "papers/2024-16.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-16.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-16.pdf",
                              "preview":  "preview-2024-16.jpg",
                              "previewUrl":  "preview-2024-16.jpg",
                              "citationHint":  "Influence of El Nino southern oscillation on precipitation variability in Northeast Thailand. Muhammad Waqas, 2024."
@@ -737,7 +737,7 @@
                              "landingPage":  "publications.html#remediation-of-chromium-contaminated-water-and-soil-by-nitrogen-and-iron-doped-biochars",
                              "file":  "papers/2024-17.png",
                              "fileUrl":  "papers/2024-17.png",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-17.png",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-17.png",
                              "preview":  "preview-2024-17.jpg",
                              "previewUrl":  "preview-2024-17.jpg",
                              "citationHint":  "Remediation of chromium contaminated water and soil by nitrogen and iron doped biochars. Muhammad Waqas, 2024."
@@ -767,7 +767,7 @@
                              "landingPage":  "publications.html#seasonal-wavenetlstm",
                              "file":  "papers/2024-18.pdf",
                              "fileUrl":  "papers/2024-18.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-18.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-18.pdf",
                              "preview":  "preview-2024-18.jpg",
                              "previewUrl":  "preview-2024-18.jpg",
                              "citationHint":  "Seasonal WaveNetLSTM. Muhammad Waqas, 2024."
@@ -819,7 +819,7 @@
                              "landingPage":  "publications.html#time-series-trend-analysis-and-forecasting-of-climate-variability-using-deep-learning-in-t",
                              "file":  "papers/2024-19.pdf",
                              "fileUrl":  "papers/2024-19.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-19.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-19.pdf",
                              "preview":  "preview-2024-19.jpg",
                              "previewUrl":  "preview-2024-19.jpg",
                              "citationHint":  "Time series trend analysis and forecasting of climate variability using deep learning in Thailand. Muhammad Waqas, 2024."
@@ -887,7 +887,7 @@
                              "landingPage":  "publications.html#a-deep-learning-perspective-on-meteorological-droughts-prediction-in-the-mun-river-basin-t",
                              "file":  "papers/2024-20.pdf",
                              "fileUrl":  "papers/2024-20.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-20.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-20.pdf",
                              "preview":  "preview-2024-20.jpg",
                              "previewUrl":  "preview-2024-20.jpg",
                              "citationHint":  "A deep learning perspective on meteorological droughts prediction in the Mun River Basin, Thailand. Muhammad Waqas, 2024."
@@ -926,7 +926,7 @@
                              "landingPage":  "publications.html#advancements-in-daily-precipitation-forecasting-a-deep-dive-into-daily-precipitation-forec",
                              "file":  "papers/2024-21.pdf",
                              "fileUrl":  "papers/2024-21.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-21.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-21.pdf",
                              "preview":  "preview-2024-21.jpg",
                              "previewUrl":  "preview-2024-21.jpg",
                              "citationHint":  "Advancements in daily precipitation forecasting A deep dive into daily precipitation forecasting hybrid methods in the Tropical Climate of Thailand. Muhammad Waqas, 2024."
@@ -974,7 +974,7 @@
                              "landingPage":  "publications.html#hydrological-model-parameter-regionalization-runoff-estimation-using-machine-learning-tech",
                              "file":  "papers/2024-22.pdf",
                              "fileUrl":  "papers/2024-22.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2024-22.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2024-22.pdf",
                              "preview":  "preview-2024-22.jpg",
                              "previewUrl":  "preview-2024-22.jpg",
                              "citationHint":  "Hydrological model parameter regionalization Runoff estimation using machine learning techniques in the Tha Chin River Basin Thailand. Muhammad Waqas, 2024."
@@ -1003,7 +1003,7 @@
                              "landingPage":  "publications.html#advances-in-artificial-intelligence-to-model-the-impact-of-el",
                              "file":  "papers/2025-23.pdf",
                              "fileUrl":  "papers/2025-23.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-23.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-23.pdf",
                              "preview":  "preview-2025-23.jpg",
                              "previewUrl":  "preview-2025-23.jpg",
                              "citationHint":  "Advances in artificial intelligence to model the impact of El. Muhammad Waqas, 2025."
@@ -1029,7 +1029,7 @@
                              "landingPage":  "publications.html#advances-in-atmospheric-oceanic-and-coupled-models-for-meteorological-forecasting",
                              "file":  "papers/2025-24.pdf",
                              "fileUrl":  "papers/2025-24.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-24.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-24.pdf",
                              "preview":  "preview-2025-24.jpg",
                              "previewUrl":  "preview-2025-24.jpg",
                              "citationHint":  "Advances in atmospheric, oceanic, and coupled models for meteorological forecasting. Muhammad Waqas, 2025."
@@ -1058,7 +1058,7 @@
                              "landingPage":  "publications.html#artificial-intelligence-in-sustainable-industrial-transformation-a-comparative-study-of-in",
                              "file":  "papers/2025-25.pdf",
                              "fileUrl":  "papers/2025-25.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-25.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-25.pdf",
                              "preview":  "preview-2025-25.jpg",
                              "previewUrl":  "preview-2025-25.jpg",
                              "citationHint":  "Artificial Intelligence in Sustainable Industrial Transformation A Comparative Study of Industry 4.0 and Industry 5.0. Muhammad Waqas, 2025."
@@ -1096,7 +1096,7 @@
                              "landingPage":  "publications.html#artificial-intelligence-driven-precipitation-downscaling-and",
                              "file":  "papers/2025-26.pdf",
                              "fileUrl":  "papers/2025-26.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-26.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-26.pdf",
                              "preview":  "preview-2025-26.jpg",
                              "previewUrl":  "preview-2025-26.jpg",
                              "citationHint":  "Artificial intelligence driven precipitation downscaling and. Muhammad Waqas, 2025."
@@ -1156,7 +1156,7 @@
                              "landingPage":  "publications.html#book-chapter-3-a-review-on-estimation-of-climate-and-land-use-change-impacts-on-tropical-s",
                              "file":  "papers/2025-27.png",
                              "fileUrl":  "papers/2025-27.png",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-27.png",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-27.png",
                              "preview":  "preview-2025-27.jpg",
                              "previewUrl":  "preview-2025-27.jpg",
                              "citationHint":  "BooK Chapter 3 A Review on Estimation of Climate and Land Use Change Impacts on Tropical Streamflow Using Remote Sensing and GIS. Muhammad Waqas, 2025."
@@ -1200,7 +1200,7 @@
                              "landingPage":  "publications.html#book-chapter-1-climate-change-and-food-security-agricultural-and-non-farm-adaptation-strat",
                              "file":  "papers/2025-28.pdf",
                              "fileUrl":  "papers/2025-28.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-28.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-28.pdf",
                              "preview":  "preview-2025-28.jpg",
                              "previewUrl":  "preview-2025-28.jpg",
                              "citationHint":  "Book Chapter 1 Climate Change and Food Security Agricultural and Non Farm Adaptation Strategies in Asia. Muhammad Waqas, 2025."
@@ -1233,7 +1233,7 @@
                              "landingPage":  "publications.html#conference-paper-1-impact-of-climate-change-and-lifestyle-on-nutritional-adequacy-and-sust",
                              "file":  "papers/2025-29.pdf",
                              "fileUrl":  "papers/2025-29.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-29.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-29.pdf",
                              "preview":  "preview-2025-29.jpg",
                              "previewUrl":  "preview-2025-29.jpg",
                              "citationHint":  "Conference paper 1 Impact of Climate Change and Lifestyle on Nutritional Adequacy and Sustainable Diets. Muhammad Waqas, 2025."
@@ -1285,7 +1285,7 @@
                              "landingPage":  "publications.html#detection-of-climate-change-signals-using-precipitation-and-temperature-time-series-by-a-h",
                              "file":  "papers/2025-30.pdf",
                              "fileUrl":  "papers/2025-30.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-30.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-30.pdf",
                              "preview":  "preview-2025-30.jpg",
                              "previewUrl":  "preview-2025-30.jpg",
                              "citationHint":  "Detection of climate change signals using precipitation and temperature time series by a hybrid deep learning framework. Muhammad Waqas, 2025."
@@ -1314,7 +1314,7 @@
                              "landingPage":  "publications.html#harnessing-non-noble-metal-doped-carbon-composites-for-remediation-of-phthalate",
                              "file":  "papers/2025-31.pdf",
                              "fileUrl":  "papers/2025-31.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-31.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-31.pdf",
                              "preview":  "preview-2025-31.jpg",
                              "previewUrl":  "preview-2025-31.jpg",
                              "citationHint":  "Harnessing non-noble metal-doped carbon composites for remediation of phthalate. Muhammad Waqas, 2025."
@@ -1344,7 +1344,7 @@
                              "landingPage":  "publications.html#hybrid-deep-learning-versus-empirical-methods-for-daily",
                              "file":  "papers/2025-32.pdf",
                              "fileUrl":  "papers/2025-32.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-32.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-32.pdf",
                              "preview":  "preview-2025-32.jpg",
                              "previewUrl":  "preview-2025-32.jpg",
                              "citationHint":  "Hybrid Deep Learning Versus Empirical Methods for Daily. Muhammad Waqas, 2025."
@@ -1395,7 +1395,7 @@
                              "landingPage":  "publications.html#multidimensional-analysis-of-climate-induced-streamflow-variability-using-cmip6-data-and-a",
                              "file":  "papers/2025-33.pdf",
                              "fileUrl":  "papers/2025-33.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-33.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-33.pdf",
                              "preview":  "preview-2025-33.jpg",
                              "previewUrl":  "preview-2025-33.jpg",
                              "citationHint":  "Multidimensional analysis of climate-induced streamflow variability using CMIP6 data and advanced modeling techniques. Muhammad Waqas, 2025."
@@ -1434,7 +1434,7 @@
                              "landingPage":  "publications.html#novel-deep-learning-framework-for-rainfall-forecasting-integrating-generative-adversarial",
                              "file":  "papers/2025-34.pdf",
                              "fileUrl":  "papers/2025-34.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-34.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-34.pdf",
                              "preview":  "preview-2025-34.jpg",
                              "previewUrl":  "preview-2025-34.jpg",
                              "citationHint":  "Novel deep learning framework for rainfall forecasting integrating generative adversarial and spatiotemporal graph neural networks. Muhammad Waqas, 2025."
@@ -1478,7 +1478,7 @@
                              "landingPage":  "publications.html#quantification-and-prediction-of-the-impact-of-enso-on-rainfed-rice-yields-in-thailand",
                              "file":  "papers/2025-35.pdf",
                              "fileUrl":  "papers/2025-35.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-35.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-35.pdf",
                              "preview":  "preview-2025-35.jpg",
                              "previewUrl":  "preview-2025-35.jpg",
                              "citationHint":  "Quantification and prediction of the impact of ENSO on rainfed rice yields in Thailand. Muhammad Waqas, 2025."
@@ -1522,7 +1522,7 @@
                              "landingPage":  "publications.html#review-a-comprehensive-review-of-the-impacts-of-climate-change-on-agriculture-in-thailand",
                              "file":  "papers/2025-36.pdf",
                              "fileUrl":  "papers/2025-36.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-36.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-36.pdf",
                              "preview":  "preview-2025-36.jpg",
                              "previewUrl":  "preview-2025-36.jpg",
                              "citationHint":  "Review A comprehensive review of the impacts of climate change on agriculture in Thailand. Muhammad Waqas, 2025."
@@ -1572,7 +1572,7 @@
                              "landingPage":  "publications.html#review-applications-of-machine-learning-and-deep-learning-in-agriculture-a-comprehensive-r",
                              "file":  "papers/2025-37.pdf",
                              "fileUrl":  "papers/2025-37.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-37.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-37.pdf",
                              "preview":  "preview-2025-37.jpg",
                              "previewUrl":  "preview-2025-37.jpg",
                              "citationHint":  "Review Applications of machine learning and deep learning in agriculture A comprehensive review. Muhammad Waqas, 2025."
@@ -1610,7 +1610,7 @@
                              "landingPage":  "publications.html#review-artificial-intelligence-and-numerical-weather-prediction-models-a-technical-survey",
                              "file":  "papers/2025-38.pdf",
                              "fileUrl":  "papers/2025-38.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2025-38.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2025-38.pdf",
                              "preview":  "preview-2025-38.jpg",
                              "previewUrl":  "preview-2025-38.jpg",
                              "citationHint":  "Review Artificial intelligence and numerical weather prediction models A technical survey. Muhammad Waqas, 2025."
@@ -1674,7 +1674,7 @@
                              "landingPage":  "publications.html#a-geospatial-graph-neural-network-framework-for-analyzing-climate-variability-impacts-on-c",
                              "file":  "papers/2026-39.png",
                              "fileUrl":  "papers/2026-39.png",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-39.png",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-39.png",
                              "preview":  "preview-2026-39.jpg",
                              "previewUrl":  "preview-2026-39.jpg",
                              "citationHint":  "A geospatial graph neural network framework for analyzing climate variability impacts on crop yields in northeast Thailand. Muhammad Waqas, 2026."
@@ -1722,7 +1722,7 @@
                              "landingPage":  "publications.html#circular-biorefinery-pathways-for-pesticide-wastewater",
                              "file":  "papers/2026-40.pdf",
                              "fileUrl":  "papers/2026-40.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-40.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-40.pdf",
                              "preview":  "preview-2026-40.jpg",
                              "previewUrl":  "preview-2026-40.jpg",
                              "citationHint":  "Circular Biorefinery Pathways for Pesticide Wastewater. Muhammad Waqas, 2026."
@@ -1771,7 +1771,7 @@
                              "landingPage":  "publications.html#deep-learning-based-direct-and-indirect-potential-evapotranspiration",
                              "file":  "papers/2026-41.pdf",
                              "fileUrl":  "papers/2026-41.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-41.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-41.pdf",
                              "preview":  "preview-2026-41.jpg",
                              "previewUrl":  "preview-2026-41.jpg",
                              "citationHint":  "Deep learning-based direct and indirect potential evapotranspiration. Muhammad Waqas, 2026."
@@ -1829,7 +1829,7 @@
                              "landingPage":  "publications.html#machine-learning-and-deep-learning-in-river-basin-modeling",
                              "file":  "papers/2026-42.pdf",
                              "fileUrl":  "papers/2026-42.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-42.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-42.pdf",
                              "preview":  "preview-2026-42.jpg",
                              "previewUrl":  "preview-2026-42.jpg",
                              "citationHint":  "Machine learning and deep learning in river basin modeling. Muhammad Waqas, 2026."
@@ -1871,7 +1871,7 @@
                              "landingPage":  "publications.html#recent-advances-in-machine-deep-learning-frameworks-for-biochar-application-in-soil-amendm",
                              "file":  "papers/2026-43.pdf",
                              "fileUrl":  "papers/2026-43.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-43.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-43.pdf",
                              "preview":  "preview-2026-43.jpg",
                              "previewUrl":  "preview-2026-43.jpg",
                              "citationHint":  "Recent advances in machine/deep learning frameworks for biochar application in soil amendment and remediation. Muhammad Waqas, 2026."
@@ -1918,7 +1918,7 @@
                              "landingPage":  "publications.html#seasonal-groundwater-trends-and-predictions-in-greenhouse",
                              "file":  "papers/2026-44.pdf",
                              "fileUrl":  "papers/2026-44.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-44.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-44.pdf",
                              "preview":  "preview-2026-44.jpg",
                              "previewUrl":  "preview-2026-44.jpg",
                              "citationHint":  "Seasonal Groundwater Trends and Predictions in Greenhouse. Muhammad Waqas, 2026."
@@ -1957,7 +1957,7 @@
                              "landingPage":  "publications.html#high-resolution-evaluation-of-wrf-cumulus-parameterization-schemes-for-rainfall-prediction",
                              "file":  "papers/2026-45.pdf",
                              "fileUrl":  "papers/2026-45.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-45.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-45.pdf",
                              "preview":  "preview-2026-45.jpg",
                              "previewUrl":  "preview-2026-45.jpg",
                              "citationHint":  "High-Resolution Evaluation of WRF Cumulus Parameterization Schemes for Rainfall Prediction in Thailand. Muhammad Waqas, 2026."
@@ -2002,7 +2002,7 @@
                              "landingPage":  "publications.html#estimation-and-evaluation-of-reference-evapotranspiration-using-an-ai-agent-based-automate",
                              "file":  "papers/2026-46.pdf",
                              "fileUrl":  "papers/2026-46.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-46.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-46.pdf",
                              "preview":  "preview-2026-46.jpg",
                              "previewUrl":  "preview-2026-46.jpg",
                              "citationHint":  "Estimation and Evaluation of Reference Evapotranspiration Using an AI-Agent-Based Automated Meteorological Data System. Muhammad Waqas, 2026."
@@ -2057,7 +2057,7 @@
                              "landingPage":  "publications.html#physics-informed-neural-networks-and-variants-in-weather-and-hydrological-modeling-a-syste",
                              "file":  "papers/2026-47.pdf",
                              "fileUrl":  "papers/2026-47.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-47.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-47.pdf",
                              "preview":  "preview-2026-47.jpg",
                              "previewUrl":  "preview-2026-47.jpg",
                              "citationHint":  "Physics-informed neural networks and variants in weather and hydrological modeling: a systematic review. Muhammad Waqas, 2026."
@@ -2086,7 +2086,7 @@
                              "landingPage":  "publications.html#non-noble-metal-and-heteroatom-co-doped-biochar-for-cr-vi-removal-production-mechanisms-an",
                              "file":  "papers/2026-48.pdf",
                              "fileUrl":  "papers/2026-48.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-48.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-48.pdf",
                              "preview":  "preview-2026-48.jpg",
                              "previewUrl":  "preview-2026-48.jpg",
                              "citationHint":  "Non-Noble Metal and Heteroatom Co-Doped Biochar for Cr(VI) Removal: Production, Mechanisms, and Performance Comparison. Muhammad Waqas, 2026."
@@ -2148,7 +2148,7 @@
                              "landingPage":  "publications.html#cmip6-driven-groundwater-level-projections-and-climate-risk-mapping-for-south-korea-using",
                              "file":  "papers/2026-49.pdf",
                              "fileUrl":  "papers/2026-49.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-49.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-49.pdf",
                              "preview":  "preview-2026-49.jpg",
                              "previewUrl":  "preview-2026-49.jpg",
                              "citationHint":  "CMIP6-Driven Groundwater-Level Projections and Climate Risk Mapping for South Korea Using a Hybrid Deep Learning Framework. Muhammad Waqas, 2026."
@@ -2197,7 +2197,7 @@
                              "landingPage":  "publications.html#weekly-cyanobacterial-bloom-risk-early-warning-using-deep-lstm-and-hybrid-cnn-lstm-models",
                              "file":  "papers/2026-50.pdf",
                              "fileUrl":  "papers/2026-50.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-50.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-50.pdf",
                              "preview":  "preview-2026-50.jpg",
                              "previewUrl":  "preview-2026-50.jpg",
                              "citationHint":  "Weekly Cyanobacterial Bloom-Risk Early Warning Using Deep LSTM and Hybrid CNN-LSTM Models in Jinyang Lake, South Korea. Muhammad Waqas, 2026."
@@ -2267,10 +2267,63 @@
                              "landingPage":  "publications.html#enso-associated-water-scarcity-across-asia-a-machine-learning-framework-using-earth-observ",
                              "file":  "papers/2026-51.pdf",
                              "fileUrl":  "papers/2026-51.pdf",
-                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/portfolio_site/papers/2026-51.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-51.pdf",
                              "preview":  "preview-2026-51.jpg",
                              "previewUrl":  "preview-2026-51.jpg",
                              "citationHint":  "ENSO-Associated Water Scarcity Across Asia: A Machine Learning Framework Using Earth Observation and CMIP6 Data. Muhammad Waqas, 2026."
+                         },
+                         {
+                             "title":  "Agricultural Nonpoint Source Pollution and Waterborne Diseases: Pathways and Applications of Conventional and AI-Based Modeling",
+                             "year":  2026,
+                             "type":  "pdf",
+                             "author":  "Muhammad Waqas, Babiker M. A. Abdel-Banat, Mohsin Nawaz, Zia Ur Rahman Farooqi, Prem Rangsiwanichpong, Shakeel Ahmad",
+                             "topics":  [
+                                            "nonpoint source pollution",
+                                            "waterborne diseases",
+                                            "agricultural water pollution",
+                                            "antimicrobial resistance",
+                                            "health hazards",
+                                            "water quality",
+                                            "public health",
+                                            "machine learning",
+                                            "deep learning"
+                                        ],
+                             "searchKeywords":  [
+                                                    "Muhammad Waqas",
+                                                    "Babiker M. A. Abdel-Banat",
+                                                    "Mohsin Nawaz",
+                                                    "Zia Ur Rahman Farooqi",
+                                                    "Prem Rangsiwanichpong",
+                                                    "Shakeel Ahmad",
+                                                    "nonpoint source pollution",
+                                                    "waterborne diseases",
+                                                    "agricultural water pollution",
+                                                    "antimicrobial resistance",
+                                                    "health hazards",
+                                                    "water quality",
+                                                    "public health",
+                                                    "machine learning",
+                                                    "deep learning"
+                                                ],
+                             "landingPage":  "publications.html#agricultural-nonpoint-source-pollution-and-waterborne-diseases-pathways-and-applications-o",
+                             "file":  "papers/2026-52.pdf",
+                             "fileUrl":  "papers/2026-52.pdf",
+                             "absoluteFileUrl":  "https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/papers/2026-52.pdf",
+                             "preview":  "preview-2026-52.jpg",
+                             "previewUrl":  "preview-2026-52.jpg",
+                             "citationHint":  "Muhammad Waqas, Babiker M. A. Abdel-Banat, Mohsin Nawaz, Zia Ur Rahman Farooqi, Prem Rangsiwanichpong, Shakeel Ahmad (2026). Agricultural Nonpoint Source Pollution and Waterborne Diseases: Pathways and Applications of Conventional and AI-Based Modeling. Water Environment Research, 98, e70708. https://doi.org/10.1002/wer.70708",
+                             "authors":  [
+                                             "Muhammad Waqas",
+                                             "Babiker M. A. Abdel-Banat",
+                                             "Mohsin Nawaz",
+                                             "Zia Ur Rahman Farooqi",
+                                             "Prem Rangsiwanichpong",
+                                             "Shakeel Ahmad"
+                                         ],
+                             "doi":  "10.1002/wer.70708",
+                             "journal":  "Water Environment Research",
+                             "volume":  "98",
+                             "articleNumber":  "e70708"
                          }
                      ]
 }

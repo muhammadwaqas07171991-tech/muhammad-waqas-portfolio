@@ -355,6 +355,19 @@ const publicationFiles = [
     "title": "ENSO-Associated Water Scarcity Across Asia: A Machine Learning Framework Using Earth Observation and CMIP6 Data",
     "file": "papers/2026-51.pdf",
     "preview": "preview-2026-51.jpg"
+  },
+  {
+    "year": "2026",
+    "type": "pdf",
+    "title": "Agricultural Nonpoint Source Pollution and Waterborne Diseases: Pathways and Applications of Conventional and AI-Based Modeling",
+    "authors": ["Muhammad Waqas", "Babiker M. A. Abdel-Banat", "Mohsin Nawaz", "Zia Ur Rahman Farooqi", "Prem Rangsiwanichpong", "Shakeel Ahmad"],
+    "journal": "Water Environment Research",
+    "volume": "98",
+    "articleNumber": "e70708",
+    "doi": "10.1002/wer.70708",
+    "keywords": ["nonpoint source pollution", "waterborne diseases", "agricultural water pollution", "antimicrobial resistance", "health hazards", "water quality", "public health", "machine learning", "deep learning"],
+    "file": "papers/2026-52.pdf",
+    "preview": "preview-2026-52.jpg"
   }
 ];
 
@@ -399,6 +412,8 @@ const publicationKeywordGroups = [
 ];
 
 const compactKeywordLabels = [
+  ["nonpoint source pollution", "Nonpoint source pollution"],
+  ["waterborne diseases", "Waterborne diseases"],
   ["machine learning", "Machine learning"],
   ["deep learning", "Deep learning"],
   ["hydrology", "Hydrology"],
@@ -454,6 +469,7 @@ function publicationKeywords(item) {
     "research publication",
     "citation-ready publication"
   ]);
+  if (item.keywords) return [...keywords, ...item.keywords];
 
   publicationKeywordGroups.forEach((group) => {
     if (group.some((term) => titleText.includes(normalizeSearchText(term)))) {
@@ -467,6 +483,10 @@ function publicationKeywords(item) {
 function publicationSearchText(item) {
   return normalizeSearchText([
     item.title,
+    (item.authors || []).join(" "),
+    item.journal,
+    item.doi,
+    item.articleNumber,
     item.file,
     item.year,
     item.type,
@@ -513,10 +533,11 @@ function injectPublicationStructuredData() {
           "name": item.title,
           "headline": item.title,
           "datePublished": item.year,
-          "author": {
-            "@type": "Person",
-            "name": "Muhammad Waqas"
-          },
+          "author": item.authors
+            ? item.authors.map((name) => ({ "@type": "Person", "name": name }))
+            : { "@type": "Person", "name": "Muhammad Waqas" },
+          ...(item.doi && { "sameAs": `https://doi.org/${item.doi}` }),
+          ...(item.journal && { "isPartOf": { "@type": "Periodical", "name": item.journal } }),
           "url": `${new URL("publications.html", window.location.href).href}#${publicationSlug(item.title)}`,
           "encoding": {
             "@type": "MediaObject",
@@ -570,10 +591,12 @@ function renderDownloads(filter = activePublicationFilter, query = activePublica
             <span>${item.type.toUpperCase()}</span>
           </div>
           <h3>${safeTitle}</h3>
+          ${item.journal ? `<p><cite>${escapeHtml(item.journal)}</cite> ${escapeHtml(item.volume)}, ${escapeHtml(item.articleNumber)}</p>` : ""}
           ${visibleKeywords ? `<div class="download-keywords" aria-label="Publication keywords">${visibleKeywords}</div>` : ""}
           <div class="download-actions">
             <a class="mini-button" href="${url}" target="_blank" rel="noopener">Open</a>
             <a class="mini-button strong" href="${url}" download>Download</a>
+            ${item.doi ? `<a class="mini-button" href="https://doi.org/${escapeHtml(item.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}
           </div>
         </div>
       </article>

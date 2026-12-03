@@ -14,7 +14,7 @@ This portfolio now includes crawler-friendly files that help search engines, aca
 ## After Publishing The Website
 
 1. Confirm the public site URL.
-2. If it is not `https://muhammadwaqas07171991-tech.github.io/portfolio_site/`, update `$siteBaseUrl` in `tools/build-ai-discovery.ps1`.
+2. If the site moves from `https://muhammadwaqas07171991-tech.github.io/muhammad-waqas-portfolio/`, update `$siteBaseUrl` in `tools/build-ai-discovery.ps1`.
 3. Run:
 
    ```powershell
